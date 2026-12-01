@@ -1,6 +1,0 @@
-program hanoi;
-
-
-
-begin
-end.
